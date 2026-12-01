@@ -213,7 +213,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div>Телефон: <a href="tel:+380969004710">+380 96 900 47 10</a></div>
    </div>
   </div>
-  <form id="orderForm" action="https://formsubmit.co/hrynchukihor@gmail.com" method="POST" novalidate>
+  <form id="orderForm" action="https://formsubmit.co/grinchuk.vadim92@gmail.com" method="POST" novalidate>
    <input type="hidden" name="_subject" value="Нова заявка з сайту ФОП Гринчук">
    <input type="hidden" name="_template" value="table">
    <input type="hidden" name="_captcha" value="false">
@@ -295,7 +295,7 @@ form.addEventListener('submit', async e => {
  btn.disabled = true; btn.textContent = 'Надсилаємо…';
  try {
   const data = Object.fromEntries(new FormData(form));
-  const r = await fetch('https://formsubmit.co/ajax/hrynchukihor@gmail.com', {
+  const r = await fetch('https://formsubmit.co/ajax/grinchuk.vadim92@gmail.com', {
    method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(data)
   });
   const j = await r.json().catch(() => ({}));
